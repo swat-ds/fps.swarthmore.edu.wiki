@@ -2,4 +2,7 @@ Welcome to the fps.swarthmore.edu wiki!
 
 Instructions for adding content to the Friends, Peace and Sanctuary site.
 
-- [Editing content using prose.io](https://github.com/swat-ds/fps.swarthmore.edu/wiki/Editing-content-using-Prose.io)
+FPS relies on the following content for updating and adding content:
+
+- [github.com](https://github.com) for storage and handling user accounts
+- [prose.io](http://prose.io/#about) for user interface
