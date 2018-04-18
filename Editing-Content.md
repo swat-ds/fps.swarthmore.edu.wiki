@@ -1,8 +1,3 @@
-FPS relies on the following content for updating and adding content:
-
-- [github.com](https://github.com) for storage and handling user accounts
-- [prose.io](http://prose.io/#about) for user interface
-
 ## Editing Content
 
 ### 1) Select the file you want to edit
