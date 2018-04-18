@@ -27,6 +27,14 @@ Note that content that is not in a post (i.e., translation text, contributor inf
 
 Here's a useful Markdown [cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) in case you need to use more options than appear in the editor
 
+- For blocks of text in a language other than the base language, use the code `{: .ar}` or `{: .en}` *after* the content, for example:
+```
+This is the content of a post set to English.
+
+دائما هناك شيء غامض يوجه قلوبنا
+{: .ar}
+```
+- Carriage returns will not render. If you need to force a newline for example in formatting poetry, use the code `<br/>`.
 - [ **images!** feel free to upload any images using the image icon in the editor menu]
 - [ **emoji!** :pizza: [these shortcuts](http://www.webpagefx.com/tools/emoji-cheat-sheet/) work if you're into that kind of thing :pizza: ]
 
