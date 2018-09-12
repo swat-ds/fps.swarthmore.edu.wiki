@@ -2,7 +2,9 @@
 
 ### 1) Select the file you want to edit
 
-Note that content that is not in a post (i.e., translation text, contributor information) lives in the [data folder](https://prose.io/#swat-ds/fps.swarthmore.edu/tree/master/_data)
+- *POSTS* live [here](http://prose.io/#swat-ds/fps.swarthmore.edu)
+- *AUTHOR BIOS* live [here](http://prose.io/#swat-ds/fps.swarthmore.edu/edit/master/_data/authors.yml)
+- *TRANSLATIONs* live [here](http://prose.io/#swat-ds/fps.swarthmore.edu/edit/master/_data/translations.yml)
 
 ### 2) Edit using Markdown
 
